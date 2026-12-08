@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ประวัติส่วนตัว | My Profile</title>
+<link rel="stylesheet" href="style.css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@200..700&display=swap" rel="stylesheet">
+<style>
+  * {
+    box-sizing: border-box;
+  }
+
+  body {
+    min-height: 100vh;
+    margin: 0;
+    padding-bottom: 40px;
+    background: linear-gradient(135deg, #e8f5e9 0%, #a5d6a7 50%, #43a047 100%);
+    color: #102a14;
+    text-align: center;
+  }
+
+  .marquee-container {
+    width: 100%;
+    overflow: hidden;
+    background-color: #2e7d32;
+    color: #ffffff;
+    padding: 10px 0;
+    margin-bottom: 24px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    text-align: left;
+  }
+
+  .marquee-text {
+    display: inline-block;
+    white-space: nowrap;
+    font-size: 1.2rem;
+    font-weight: bold;
+    padding-left: 100%;
+    animation: scroll-text 12s linear infinite;
+  }
+
+  @keyframes scroll-text {
+    0% {
+      transform: translateX(0);
+    }
+    100% {
+      transform: translateX(-100%);
+    }
+  }
+
+  .main-box {
+    max-width: 620px;
+    margin: 0 auto;
+    padding: 32px 24px;
+    background: rgba(255, 255, 255, 0.92);
+    border: 3px solid #2e7d32;
+    border-radius: 24px;
+    box-shadow: 0 10px 25px rgba(16, 42, 20, 0.16);
+  }
+
+  /* ขยายขนาดและตกแต่งรูปโปรไฟล์ */
+  .profile-img {
+    width: 220px;
+    height: 220px;
+    object-fit: cover;
+    border-radius: 24px;
+    border: 4px solid #ffffff;
+    outline: 3px solid #2e7d32;
+    box-shadow: 0 8px 20px rgba(27, 94, 32, 0.28);
+    display: block;
+    margin: 0 auto 20px auto;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+  }
+
+  .profile-img:hover {
+    transform: scale(1.04) rotate(1deg);
+    box-shadow: 0 12px 26px rgba(27, 94, 32, 0.38);
+  }
+
+  /* กรอบสำหรับหัวข้อที่ 1-6 (สไตล์เดียวกับกรอบหลัก) */
+  .topic-box {
+    margin-top: 20px;
+    padding: 18px 20px;
+    background: rgba(255, 255, 255, 0.95);
+    border: 2px solid #2e7d32;
+    border-radius: 18px;
+    box-shadow: 0 6px 16px rgba(16, 42, 20, 0.1);
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+  }
+
+  .topic-box:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 20px rgba(27, 94, 32, 0.18);
+  }
+
+  .topic-box h3 {
+    margin-top: 0;
+  }
+
+  h3 {
+    margin-top: 24px;
+    margin-bottom: 10px;
+    padding-bottom: 6px;
+    border-bottom: 2px dashed #81c784;
+    color: #1b5e20;
+  }
+
+  p {
+    margin: 6px 0;
+    line-height: 1.6;
+  }
+</style>
+</head>
+<body>
+
+<div class="marquee-container">
+  <div class="marquee-text">ยินดีต้อนรับเข้าสู่ประวัติส่วนตัว</div>
+</div>
+
+<div class="main-box">
+  <img src="S__17489925.jpg" alt="รูปโปรไฟล์ของ ณันฐโชค หวังไพบูลย์" class="profile-img">
+  <p><b>นายณันฐโชค หวังไพบูลย์</b></p>
+  <p>ชื่อเล่น : นาโช่</p>
+  <p>นักเรียนชั้นมัธยมศึกษาปีที่ 4/5</p>
+  <p>ยินดีต้อนรับเข้าสู่เว็บไซต์ประวัติส่วนตัวของฉัน</p>
+
+  <div class="topic-box">
+    <h3>1. ประวัติส่วนตัว</h3>
+    <p><b>ชื่อ-นามสกุล :</b> นายณันฐโชค หวังไพบูลย์</p>
+    <p><b>ชื่อเล่น :</b> นาโช่</p>
+    <p><b>วันเกิด :</b> 26 พฤษภาคม 2554</p>
+    <p><b>อายุ :</b> 15 ปี</p>
+    <p><b>เพศ :</b> ชาย</p>
+    <p><b>สัญชาติ :</b> ไทย</p>
+    <p><b>เชื้อชาติ :</b> ไทย</p>
+    <p><b>ศาสนา :</b> พุทธ</p>
+    <p><b>กรุ๊ปเลือด :</b> A</p>
+    <p><b>ที่อยู่ :</b> จังหวัดกรุงเทพมหานคร ดอนเมือง ประเทศไทย</p>
+    <p><b>คติประจำใจ :</b> อย่าเป็นคนรกโลก</p>
+  </div>
+
+  <div class="topic-box">
+    <h3>2. ประวัติการศึกษา</h3>
+    <p>ระดับมัธยม</p>
+    <p>โรงเรียนนวมินทราชินูทิศหอวังนนทบุรี</p>
+  </div>
+
+  <div class="topic-box">
+    <h3>3. ความสามารถพิเศษ</h3>
+    <p>กินข้าวหมากแล้วไม่อ้วก</p>
+  </div>
+
+  <div class="topic-box">
+    <h3>4. งานอดิเรกและความสนใจ</h3>
+    <p>เล่นเกม ศึกษาเรื่องนก</p>
+  </div>
+
+  <div class="topic-box">
+    <h3>5. เป้าหมายในอนาคต</h3>
+    <p>รวย มีงานที่มั่นคงเลี้ยงพ่อแม่ได้</p>
+  </div>
+
+  <div class="topic-box">
+    <h3>6. ช่องทางการติดต่อ</h3>
+    <p><b>Facebook :</b> nuntachok</p>
+    <p><b>Instagram :</b> ntc_wpb</p>
+    <p><b>Email :</b> std21635@email.com</p>
+    <p><b>โทรศัพท์ :</b> 090-907-9792</p>
+  </div>
+</div>
+
+</body>
+</html>
